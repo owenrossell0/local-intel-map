@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.kmz
+*.kml
+.DS_Store
+# Keep your real research data out of the repo
+/pins.json
+/config.local.json
+/data/

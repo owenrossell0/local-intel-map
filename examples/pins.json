@@ -1,0 +1,36 @@
+[
+  {
+    "category": "Zoning and Permits",
+    "description": "A made-up small retail building approved at a made-up corner. Included only to show the file format.",
+    "event_date": "2026-01-12",
+    "lat": 40.0001,
+    "lon": -86.0001,
+    "name": "Exampleton Corner Shops (APPROVED)",
+    "placement_basis": "fictional example coordinate",
+    "region": "North Example",
+    "source": "Fictional Exampleton council minutes, 2026-01-12",
+    "town": "Exampleton"
+  },
+  {
+    "category": "Openings",
+    "event_date": "2026-02-03",
+    "lat": 40.0012,
+    "lon": -86.0023,
+    "name": "Sample Grocery (OPENED)",
+    "placement_basis": "fictional example coordinate",
+    "region": "North Example",
+    "source": "Fictional store opening notice, 2026-02-03",
+    "town": "Exampleton"
+  },
+  {
+    "category": "Development",
+    "event_date": "2026-03-18",
+    "lat": 39.9905,
+    "lon": -85.991,
+    "name": "Demo Housing Project (UNDER CONSTRUCTION)",
+    "placement_basis": "fictional example coordinate",
+    "region": "South Example",
+    "source": "Fictional Sampleville permit record, 2026-03-18",
+    "town": "Sampleville"
+  }
+]

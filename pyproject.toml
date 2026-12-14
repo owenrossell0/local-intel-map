@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-intel-map"
+version = "0.1.0"
+description = "Fail-closed KMZ builder for dated, sourced local development intel"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Owen Rossell" }]
+keywords = ["kmz", "kml", "google-earth", "commercial-real-estate", "research"]
+dependencies = []
+
+[project.scripts]
+local-intel-map = "local_intel_map.__main__:main"
+
+[tool.setuptools]
+packages = ["local_intel_map"]
